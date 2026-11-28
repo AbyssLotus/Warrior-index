@@ -81,6 +81,33 @@
           <li>Kleinberg, J., Mullainathan, S., &amp; Raghavan, M. Inherent Trade-Offs in the Fair Determination of Risk Scores. Innovations in Theoretical Computer Science.</li>
           <li>Wisconsin Supreme Court. State v. Loomis. Official Court Ruling.</li>
         </ul>
+
+        <br>
+
+        <h3> The Problem of Unrepresentative Data </h3> <br>
+        <p>A machine learning model can only be as fair as the data it learns from. If a training set contains far more examples of one group than another, the model becomes highly accurate on the majority group and much less reliable on everyone else. The overall accuracy number can still look excellent, because the average hides how badly the model performs on smaller groups. This becomes a serious ethical problem when the system is used to make decisions about real people, especially when the people using it trust the output more than they should.</p>
+        <br>
+        <h3> Case Study: Gender Shades and the Arrest of Robert Williams </h3> <br>
+        <p>In the Gender Shades study, researchers Joy Buolamwini and Timnit Gebru tested commercial facial analysis software from IBM, Microsoft, and Face++ on a balanced set of faces. The systems were nearly perfect on lighter-skinned men, with error rates under 1 percent. On darker-skinned women, error rates climbed as high as 34.7 percent. The researchers traced the gap to benchmark datasets that were overwhelmingly made up of lighter-skinned faces, meaning the companies had been measuring success on the same group the systems already handled well.</p>
+        <br>
+        <p>These errors have real consequences when police use facial recognition to find suspects. In January 2020, Detroit police arrested Robert Williams, a Black man, on his front lawn in front of his wife and young daughters. A facial recognition search had matched a blurry surveillance image from a store theft to his old driver's license photo. Williams was held for about 30 hours before detectives admitted the man in the footage was not him. The software report was labeled as an investigative lead only, not probable cause, but officers treated the match as enough to make an arrest without doing other detective work to confirm it.</p>
+        <br>
+        <p>Williams later sued the city with the help of the ACLU. In a 2024 settlement, the Detroit Police Department agreed that officers can no longer arrest someone based only on a facial recognition match, and that they must disclose to defendants when the technology was used in their case.</p>
+        <br>
+        <h3> Responsibility and Next Steps </h3> <br>
+        <p>Like COMPAS, facial recognition spreads blame across many hands. The vendor says the result is just a lead, the analyst says they only passed it along, and the officers say they trusted the system. Because each person can point to someone else, the person most harmed is the only one who pays the cost. Moving forward, agencies should require independent accuracy testing broken down by race and gender before buying any system, ban arrests based on a match alone, and tell defendants whenever an algorithm played a role in their case so they have the chance to challenge it.</p>
+        <br>
+        <h3> Key Discussion Findings </h3> <br>
+        <ul>
+          <li><strong>Hidden Error Gaps:</strong> A high overall accuracy score can hide error rates that are dozens of times worse for groups that were underrepresented in the training data.</li>
+          <li><strong>Automation Bias:</strong> Even when software is labeled as a lead only, people tend to over-trust its output, turning a statistical guess into an arrest.</li>
+        </ul>
+        <br> <h3>Citations</h3><br>
+        <ul>
+          <li>Buolamwini, J., &amp; Gebru, T. Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification. Proceedings of Machine Learning Research.</li>
+          <li>Hill, K. Wrongfully Accused by an Algorithm. The New York Times.</li>
+          <li>American Civil Liberties Union. Williams v. City of Detroit. Case Settlement Announcement.</li>
+        </ul>
       </div>
     </section>
 
