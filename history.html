@@ -74,6 +74,27 @@
     <ul>
       <li>Shortliffe, E. H. Computer-Based Medical Consultations: MYCIN. Elsevier/North-Holland.</li>
     </ul>
+
+    <br> 
+
+    <h3> From Brain-Inspired Machines to Deep Learning </h3> <br>
+        <p>While expert systems tried to copy human reasoning with rules, a second branch of early AI tried to copy the brain itself. This connectionist approach modeled an artificial neuron as a simple unit that adds up weighted inputs and fires if the total passes a threshold. Instead of being programmed, the machine adjusted its own weights every time it guessed wrong. This idea of learning from examples is the direct ancestor of every modern neural network, but it took almost thirty years and one major collapse before it worked at scale.</p>
+        <br> <h3> Case Study: Rosenblatt's Perceptron </h3> <br>
+        <p>In 1958, psychologist Frank Rosenblatt at the Cornell Aeronautical Laboratory introduced the Perceptron, a learning machine funded by the U.S. Office of Naval Research. The hardware version, the Mark I Perceptron, used a 20 by 20 grid of light sensors as a camera and motor-driven dials as adjustable weights. After being shown labeled examples, it could learn to tell simple shapes and letters apart without anyone writing rules for them. The press reaction was enormous, and newspapers reported that the Navy expected the machine to eventually walk, talk, see, and even be aware of its own existence.</p>
+        <br>
+        <p>The hype did not last. In 1969, Marvin Minsky and Seymour Papert published the book Perceptrons, which proved mathematically that a single-layer perceptron cannot learn some very basic patterns. The most famous example is XOR, a rule that outputs true only when exactly one of two inputs is on. No single straight line can separate those cases, so the perceptron could never learn it no matter how long it trained. Stacking several layers could fix this in theory, but no one had a reliable way to train the hidden layers. Funding for neural network research dried up for more than a decade.</p>
+        <br>
+        <p>The comeback arrived in 1986, when David Rumelhart, Geoffrey Hinton, and Ronald Williams popularized backpropagation. This method sends the error at the output backward through the network, telling each hidden layer how much it contributed to the mistake and how to adjust. With a way to train multiple layers, networks could finally learn XOR and far more complicated patterns.</p>
+        <br> <h3> Connection to Modern AI Systems </h3> <br>
+        <p>Every modern deep learning system, from image classifiers to large language models, is built from billions of units that work almost exactly like Rosenblatt's neuron: weighted inputs, a sum, and an activation. Backpropagation is still the method used to train them. What changed was not the core idea but the amount of data and computing power available, which finally let these networks grow deep enough to be useful.</p>
+        <br>
+        <p>The Perceptron story also repeats in how modern AI is discussed. The 1958 headlines promised a conscious machine from a device that could sort shapes, and the backlash that followed set the field back years. Today's systems are far more capable, but claims that they truly understand or think still run ahead of what the technology actually does, which creates the same risk of overpromising and disappointment.</p>
+        <br> <h3>Citations</h3><br>
+        <ul>
+          <li>Rosenblatt, F. The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain. Psychological Review.</li>
+          <li>Minsky, M., &amp; Papert, S. Perceptrons: An Introduction to Computational Geometry. MIT Press.</li>
+          <li>Rumelhart, D. E., Hinton, G. E., &amp; Williams, R. J. Learning Representations by Back-Propagating Errors. Nature.</li>
+        </ul>
   </div>
 </section>
 
