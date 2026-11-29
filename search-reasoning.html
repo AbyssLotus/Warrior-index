@@ -73,6 +73,24 @@
           <li>Hart, P. E., Nilsson, N. J., &amp; Raphael, B. A Formal Basis for the Heuristic Determination of Minimum Cost Paths. IEEE Transactions on Systems Science and Cybernetics.</li>
           <li>Russell, S., &amp; Norvig, P. Artificial Intelligence: A Modern Approach. Pearson.</li>
         </ul>
+
+        <br>
+
+        <h3> Scaling Minimax With Pruning and Evaluation </h3> <br>
+        <p>Minimax works perfectly in theory, but in practice a game tree grows far too fast to search to the end. Chess has roughly 35 legal moves per turn, so looking just ten moves ahead means billions of positions. Real game-playing systems handle this in two ways. First, alpha-beta pruning skips any branch that is already proven to be worse than a move the agent has found, which can roughly double how deep the search reaches in the same amount of time. Second, because the search has to stop before the game ends, an evaluation function scores each unfinished position with an educated guess about who is winning, such as material count, king safety, and piece mobility.</p>
+        <br>
+        <h3> Case Study: IBM's Deep Blue vs. Garry Kasparov </h3> <br>
+        <p>In May 1997, IBM's Deep Blue defeated world chess champion Garry Kasparov 3.5 to 2.5 in a six-game rematch, the first time a computer had beaten a reigning world champion under standard tournament conditions. Deep Blue did not learn chess the way a person does. It was a massive adversarial search engine built around alpha-beta minimax, running on custom chess chips that let it examine around 200 million positions per second.</p>
+        <br>
+        <p>The search was guided by a hand-tuned evaluation function with thousands of features written by programmers working alongside chess grandmasters. Deep Blue also used selective extensions, which searched deeper on forcing moves like checks and captures where a mistake would be most costly. This combination let it look many moves ahead and assume that Kasparov would always choose the strongest reply, which is exactly the opponent model that minimax is built on.</p>
+        <br>
+        <p>Despite the victory, Deep Blue showed the limits of brute-force adversarial search. Its strength came entirely from raw speed and expert-written scoring rules, not from any general understanding of the game, and it could do nothing besides play chess. The same approach failed for the game of Go, which has around 250 moves per turn and positions that are very hard to score by hand. Go was not mastered until 2016, when DeepMind's AlphaGo replaced the hand-written evaluation function with neural networks that learned to judge positions from millions of games, then combined them with a different search method called Monte Carlo tree search.</p>
+        <br> <h3>Citations</h3><br>
+        <ul>
+          <li>Campbell, M., Hoane, A. J., &amp; Hsu, F. Deep Blue. Artificial Intelligence.</li>
+          <li>Silver, D., et al. Mastering the Game of Go with Deep Neural Networks and Tree Search. Nature.</li>
+          <li>Russell, S., &amp; Norvig, P. Artificial Intelligence: A Modern Approach. Pearson.</li>
+        </ul>
       </div>
     </section>
 
