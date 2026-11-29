@@ -56,11 +56,30 @@
     <section class="container" aria-labelledby="evidence-title">
       <!-- ✏️ EVIDENCE: replace the contents of this panel when your evidence is ready -->
       <div class="evidence glass reveal" style="--d: 3">
-        <div class="evidence-inner">
-          <span class="evidence-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9"/></svg></span>
-          <h2 class="evidence-title" id="evidence-title">Evidence coming soon</h2>
-        </div>
-      </div>
+        <h2>Generative AI and Large Language Models</h2> <br>
+        <h3> Predicting the Next Word </h3> <br>
+        <p>At a conceptual level, a large language model does one thing: it predicts the next piece of text. Text is broken into small chunks called tokens, and the model is trained on enormous amounts of writing to guess which token is most likely to come next. Modern LLMs are built on the transformer architecture, which uses a mechanism called attention to weigh how much every earlier word in a passage matters for predicting the next one. By repeating this prediction one token at a time, the model can write essays, answer questions, and generate code.</p>
+        <br>
+        <p>The key point is that the model is trained to produce text that sounds likely, not text that is checked to be true. It has no built-in database of facts that it looks up. When a question matches patterns it saw often during training, the most likely answer is usually correct. When it does not, the model still produces fluent, confident text that can be completely made up. These invented answers are called hallucinations.</p>
+        <br> <h3> Case Study: Mata v. Avianca and the Fake Court Cases </h3> <br>
+        <p>In 2023, Roberto Mata sued the airline Avianca, claiming a metal serving cart injured his knee during a flight. When the airline asked the federal court in New York to dismiss the case, Mata's lawyers filed a brief arguing it should continue. The brief cited more than half a dozen earlier court decisions, including one called Varghese v. China Southern Airlines, complete with quotes and case numbers.</p>
+        <br>
+        <p>Neither the airline's lawyers nor the judge could find these cases, because they did not exist. One of the attorneys had used ChatGPT to research the brief. When he asked the chatbot whether the cases were real, it assured him they were and claimed they could be found in legal databases. Judge P. Kevin Castel fined the two lawyers and their firm $5,000 and ordered them to send letters to the real judges who had been falsely named as authors of the fake opinions.</p>
+        <br> <h3> Case Study: GitHub Copilot's Speed and Security </h3> <br>
+        <p>GitHub Copilot, an AI assistant built into code editors, suggests whole lines and functions as a developer types. Code is a natural fit for generative AI because programming languages are highly structured and huge amounts of public code exist to train on. In a controlled experiment by researchers from GitHub and Microsoft, programmers were asked to build a small web server in JavaScript, and the group with Copilot finished 55.8 percent faster than the group without it.</p>
+        <br>
+        <p>A separate study from New York University looked at the security of that code. Researchers gave Copilot 89 scenarios based on well-known software weaknesses, such as SQL injection, and analyzed 1,689 programs it produced. Roughly 40 percent of them contained security vulnerabilities. Copilot learned from public code, and public code is full of insecure examples, so the model reproduced common mistakes along with common patterns. Because the vulnerable code still ran, a developer who only checked that it worked would never notice the problem.</p>
+        <br> <h3> Evaluating Appropriate Use </h3> <br>
+        <p>Both case studies come from the same root: the model generates what looks right, not what has been verified. The lawyer's mistake was not using AI, but using it as a source of facts instead of a drafting tool. Asking ChatGPT to confirm its own answer did nothing, because it generated that reply with the same next-token prediction that created the error. Copilot shows the other side, since it gave a real speed boost on routine work that a developer could review and test.</p>
+        <br>
+        <p>Generative AI is appropriate when a person can easily check the output, such as brainstorming ideas, rewording a paragraph, summarizing a document they have in front of them, or drafting code that will be reviewed and tested. It is inappropriate as the final word on facts, citations, medical advice, or security-critical code like logins and database queries, where a confident mistake causes real harm and no one verifies it.</p>
+        <br> <h3>Citations</h3><br>
+        <ul>
+          <li>Vaswani, A., et al. Attention Is All You Need. Advances in Neural Information Processing Systems.</li>
+          <li>United States District Court for the Southern District of New York. Mata v. Avianca, Inc. Opinion and Order on Sanctions.</li>
+          <li>Peng, S., Kalliamvakou, E., Cihon, P., &amp; Demirer, M. The Impact of AI on Developer Productivity: Evidence from GitHub Copilot. arXiv.</li>
+          <li>Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., &amp; Karri, R. Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions. IEEE Symposium on Security and Privacy.</li>
+        </ul>
     </section>
 
     <nav class="pager container" aria-label="Outcome pages">
