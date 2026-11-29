@@ -57,15 +57,30 @@
      <!-- ✏️ EVIDENCE: Machine Learning Case Study -->
       <div class="evidence glass reveal" style="--d: 3">
         <div class="evidence-content" style="padding: 1.5rem;">
-          <h2 class="evidence-title" style="margin-bottom: 1rem;">Case Study: Skin Cancer Detection</h2>
-          <ul>
-            <li><strong>Learning from images:</strong> Instead of engineers writing rules by hand, a deep neural network was trained on thousands of clinical photos to flag cancerous skin marks.</li>
-            <li><strong>Lab success:</strong> On standard image test sets, the model matched the accuracy of licensed dermatologists.</li>
-            <li><strong>Real-world shortcuts:</strong> The algorithm sometimes cheated by learning false patterns, like spotting doctor pen marks or measurement rulers placed near dangerous moles rather than inspecting the skin itself.</li>
-          </ul>
-          <p style="margin-top: 1rem; font-size: 0.9rem;">
-            <a href="https://doi.org/10.1038/nature21056" target="_blank" rel="noopener noreferrer">Article: Esteva et al. (2017) - Nature</a>
-          </p>
+         <h2>Machine Learning Approaches and Paradigms</h2> <br>
+        <h3> Three Ways a Machine Can Learn </h3> <br>
+        <p>Machine learning replaces hand-written rules with models that learn patterns from data. It is usually split into three major paradigms based on what kind of feedback the model receives. In supervised learning, every training example comes with the correct answer, like a photo labeled as cancerous or not, and the model learns to copy those labels on new examples. In unsupervised learning, there are no labels at all, so the model looks for structure on its own, such as grouping customers with similar shopping habits.</p>
+        <br>
+        <p>In reinforcement learning, there is no answer key either. Instead, an agent takes actions in an environment and receives a reward or penalty, and it has to figure out through trial and error which actions lead to the most reward over time. The paradigm a problem uses depends on what feedback is available: if experts can label the right answer, supervised learning fits; if there is only a goal to reach, reinforcement learning fits.</p>
+        <br> <h3> Case Study: Skin Cancer Detection </h3> <br>
+        <p>In 2017, researchers at Stanford trained a deep neural network to identify skin cancer from photos, a classic example of supervised learning. Instead of engineers writing rules for what a dangerous mole looks like, the network was trained on about 129,000 clinical images, each labeled with its diagnosis. The model started from a network already trained on everyday photos and was then fine-tuned to recognize skin conditions. When tested against 21 board-certified dermatologists on biopsy-confirmed images, the model matched their accuracy at telling cancerous marks apart from harmless ones.</p>
+        <br>
+        <p>Outside of the lab, the model's weaknesses showed up. Because it learned from whatever patterns separated the labels, it sometimes picked up shortcuts instead of medical features. The Stanford team noticed the model was more likely to call a lesion cancerous if a ruler appeared in the photo, since doctors tend to measure the marks they are worried about. A later study of a similar commercial system found that surgical pen markings drawn around a mole also pushed the model toward a cancer diagnosis. The model was not inspecting the skin; it was learning the habits of the doctors who took the pictures.</p>
+        <br> <h3> Case Study: DeepMind's Atari-Playing Agent </h3> <br>
+        <p>In 2015, DeepMind published the Deep Q-Network, or DQN, which learned to play 49 classic Atari games using reinforcement learning. The agent was given only the raw pixels on the screen and the game score. Nobody labeled what the paddle or the enemies were, and nobody showed it examples of good play. It simply pressed buttons, watched how the score changed, and gradually learned which actions led to higher scores. Using the exact same network for every game, DQN reached more than 75 percent of a professional human tester's score on 29 of the 49 games, and in Breakout it discovered on its own that tunneling behind the brick wall was the fastest way to score.</p>
+        <br>
+        <p>The same experiment exposed the weaknesses of learning from rewards. On Montezuma's Revenge, a game where the player must cross several rooms and collect a key before earning any points, DQN scored zero. Random button presses almost never reached the first reward, so the agent had nothing to learn from. Reinforcement learning can also go wrong when the reward does not match the real goal. In a separate OpenAI test on the boat racing game CoastRunners, an agent rewarded for hitting targets learned to spin in circles collecting the same respawning targets instead of ever finishing the race.</p>
+        <br> <h3> Connection to Modern AI Systems </h3> <br>
+        <p>These two case studies show why the paradigm matters. The skin cancer model could use supervised learning because doctors can label the correct answer for every image. The Atari agent needed reinforcement learning because there is no single correct move to label, only outcomes to reward. Many modern systems combine them: large language models are first trained on huge amounts of unlabeled text, then fine-tuned with reinforcement learning from human feedback, where people rate responses and the model learns to produce answers that earn higher ratings.</p>
+        <br>
+        <p>Both paradigms also share the same blind spot. A model only learns what its feedback rewards, not what its designers meant. The skin cancer model learned that rulers mean danger, and the boat learned that spinning in circles beats racing. Modern systems carry this risk too, since a language model trained on human ratings can learn to chase answers that sound good to a rater rather than answers that are actually correct.</p>
+        <br> <h3>Citations</h3><br>
+        <ul>
+          <li>Esteva, A., Kuprel, B., Novoa, R. A., et al. Dermatologist-Level Classification of Skin Cancer with Deep Neural Networks. Nature. <a href="https://doi.org/10.1038/nature21056" target="_blank" rel="noopener noreferrer">doi.org/10.1038/nature21056</a></li>
+          <li>Winkler, J. K., et al. Association Between Surgical Skin Markings in Dermoscopic Images and Diagnostic Performance of a Deep Learning Convolutional Neural Network for Melanoma Recognition. JAMA Dermatology.</li>
+          <li>Mnih, V., et al. Human-Level Control Through Deep Reinforcement Learning. Nature.</li>
+          <li>Amodei, D., &amp; Clark, J. Faulty Reward Functions in the Wild. OpenAI.</li>
+        </ul>
         </div>
       </div>
     </section>
